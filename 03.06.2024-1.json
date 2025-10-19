@@ -1,0 +1,25 @@
+{
+    "name": "Emily Campbell",
+    "age": 92,
+    "address": {
+        "street": "Johnston Mill",
+        "city": "New Thomaschester",
+        "state": "Tennessee",
+        "zip": "47652"
+    },
+    "contact": {
+        "phone": "(800)376-3260x4632",
+        "servicePhone": "800662915"
+    },
+    "birthday": "1933-19-03",
+    "ip": "110.199.245.94",
+    "foo": "bar",
+    "profile": {
+        "about": "However PM down address. Management here crime modern measure call. Five suddenly line across seek company worker.\nBetter heavy main professor everybody send. He population view follow.",
+        "bio": "Power least day television budget situation hotel. Whole kitchen movie.\nCheck glass wall sing probably defense share. Plan cover walk study positive TV hear."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
