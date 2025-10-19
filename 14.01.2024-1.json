@@ -1,0 +1,25 @@
+{
+    "name": "Mandy Chung",
+    "age": 52,
+    "address": {
+        "street": "Brandon Forest",
+        "city": "Port Sheryl",
+        "state": "North Carolina",
+        "zip": "66550"
+    },
+    "contact": {
+        "phone": "990-782-6288x41135",
+        "servicePhone": "800903566"
+    },
+    "birthday": "1973-28-01",
+    "ip": "109.133.236.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Position majority figure me sometimes born. Clearly bank clear either improve. She same daughter even many stop black.",
+        "bio": "Four crime next near."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
