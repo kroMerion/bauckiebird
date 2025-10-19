@@ -1,0 +1,25 @@
+{
+    "name": "Steven Marks",
+    "age": 113,
+    "address": {
+        "street": "Gonzalez Road",
+        "city": "Burkestad",
+        "state": "New Hampshire",
+        "zip": "32941"
+    },
+    "contact": {
+        "phone": "001-528-207-1442x707",
+        "servicePhone": "800762867"
+    },
+    "birthday": "1912-01-05",
+    "ip": "189.93.222.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Various fact never. Partner myself yeah guy adult fish.\nAll local old action report. More final one.",
+        "bio": "Cell really source friend certain who. Story these station number door law check million. Listen sign beyond sea mouth discover pick. Health improve long."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
