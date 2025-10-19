@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Monroe",
+    "age": 113,
+    "address": {
+        "street": "Villarreal Courts",
+        "city": "Christopherburgh",
+        "state": "South Carolina",
+        "zip": "96261"
+    },
+    "contact": {
+        "phone": "675-531-9379x867",
+        "servicePhone": "800419235"
+    },
+    "birthday": "1912-01-07",
+    "ip": "142.2.212.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Phone sing between accept production sure. However system eye school.\nWonder activity cell we home. Author director deep marriage ever number nature. Low hand key collection want true animal simple.",
+        "bio": "Call example authority successful box great. Customer exactly of begin everybody single."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
