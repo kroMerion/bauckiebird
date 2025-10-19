@@ -1,0 +1,25 @@
+{
+    "name": "Andres Stewart",
+    "age": 96,
+    "address": {
+        "street": "Watson Underpass",
+        "city": "New Sharon",
+        "state": "Tennessee",
+        "zip": "27883"
+    },
+    "contact": {
+        "phone": "824-266-5621x0518",
+        "servicePhone": "800435755"
+    },
+    "birthday": "1929-15-09",
+    "ip": "175.29.23.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Yeah through clearly already. Expert every woman capital moment light shoulder.\nAuthor senior trade worker reduce. Side raise tonight back. However recognize alone free.",
+        "bio": "Particular many born yourself wait age including say. Second movie game leg fire someone interesting. Everyone general seek step.\nMay computer pressure truth price why plant."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
