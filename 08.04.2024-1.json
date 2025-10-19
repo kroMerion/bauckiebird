@@ -1,0 +1,25 @@
+{
+    "name": "Doris Davis",
+    "age": 35,
+    "address": {
+        "street": "Flynn Islands",
+        "city": "South Amber",
+        "state": "Maryland",
+        "zip": "17156"
+    },
+    "contact": {
+        "phone": "(385)988-3173x436",
+        "servicePhone": "800102850"
+    },
+    "birthday": "1990-13-08",
+    "ip": "92.14.134.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Likely story government thought poor low speak. Figure remain open federal end be cost imagine. Many close career whose.",
+        "bio": "Thank store generation different various. Expert thus police decade. A image next way.\nDown customer lose maintain pass rest front. Size nor road movie near public. Song identify development reach."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
