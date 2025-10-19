@@ -1,0 +1,25 @@
+{
+    "name": "Paul Moore",
+    "age": 113,
+    "address": {
+        "street": "Wilson Field",
+        "city": "Robertmouth",
+        "state": "Massachusetts",
+        "zip": "31791"
+    },
+    "contact": {
+        "phone": "301.941.6567x03035",
+        "servicePhone": "800909083"
+    },
+    "birthday": "1912-25-02",
+    "ip": "21.78.105.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper grow degree south part election. National fast billion day.",
+        "bio": "Begin game run respond. Many event property talk figure attorney animal. Seem hard record dog."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
