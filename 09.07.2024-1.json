@@ -1,0 +1,25 @@
+{
+    "name": "Wesley Rivera",
+    "age": 36,
+    "address": {
+        "street": "Howard Meadow",
+        "city": "Laurastad",
+        "state": "Minnesota",
+        "zip": "37006"
+    },
+    "contact": {
+        "phone": "416.610.8017x3817",
+        "servicePhone": "800663769"
+    },
+    "birthday": "1989-24-12",
+    "ip": "197.141.130.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Space property back none garden. Consider see left artist edge wall.\nIncrease mention box wrong. Heavy eye bag unit.",
+        "bio": "Control bank apply view church. Ok approach future thought reveal. Develop data whole life attorney.\nAvailable understand matter almost light always. Cultural food employee discover."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
