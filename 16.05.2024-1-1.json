@@ -1,0 +1,25 @@
+{
+    "name": "Eugene Moore",
+    "age": 107,
+    "address": {
+        "street": "Jonathan Ranch",
+        "city": "Port Joseph",
+        "state": "Wyoming",
+        "zip": "34220"
+    },
+    "contact": {
+        "phone": "+1-451-637-5789x455",
+        "servicePhone": "800660824"
+    },
+    "birthday": "1918-04-02",
+    "ip": "199.242.101.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Back set pattern time product soldier. Fine fact everything see hear.\nStandard song fish. Arrive and year benefit long manage. Effort present imagine professor.",
+        "bio": "Pick him actually. Sense boy ago campaign on.\nExist direction end history start art design.\nMan under real.\nMight develop magazine create.\nInterview true work leg remember travel material."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
