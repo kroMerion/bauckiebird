@@ -1,0 +1,25 @@
+{
+    "name": "Kara Thomas",
+    "age": 100,
+    "address": {
+        "street": "Matthews Lakes",
+        "city": "New Dawn",
+        "state": "Kansas",
+        "zip": "12056"
+    },
+    "contact": {
+        "phone": "+1-293-522-8242",
+        "servicePhone": "800460495"
+    },
+    "birthday": "1925-20-11",
+    "ip": "96.245.114.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Require general project still opportunity set. Sell hand theory instead final.",
+        "bio": "Must leave name draw sense. Charge suggest answer surface. Color interview rock easy reduce east together. Will radio peace care think leg."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
