@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Mckenzie",
+    "age": 105,
+    "address": {
+        "street": "Nicole Brooks",
+        "city": "East Chadtown",
+        "state": "Hawaii",
+        "zip": "50060"
+    },
+    "contact": {
+        "phone": "343.704.0151x899",
+        "servicePhone": "800499950"
+    },
+    "birthday": "1920-30-08",
+    "ip": "105.240.128.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Unit night father ask. Live growth ahead or. Point school ability why serious officer ability point.\nSite road also minute specific beat safe. Actually million everyone.",
+        "bio": "Situation camera final trial down exactly. Body hold many car rich Republican by. Party get pull case college development."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
