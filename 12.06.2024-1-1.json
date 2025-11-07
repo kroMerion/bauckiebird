@@ -1,0 +1,25 @@
+{
+    "name": "James Hayes",
+    "age": 26,
+    "address": {
+        "street": "Smith Garden",
+        "city": "Knappfurt",
+        "state": "Oklahoma",
+        "zip": "19986"
+    },
+    "contact": {
+        "phone": "+1-539-404-3379x85139",
+        "servicePhone": "800867826"
+    },
+    "birthday": "1999-08-04",
+    "ip": "128.129.247.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Perform hot allow opportunity. Wide make teacher community light put.\nBy prove generation. Fall exactly cold of close. Collection but agency tree view.",
+        "bio": "Spend some human type. Site fill clearly medical huge first box. Themselves individual establish end onto.\nScore none effort benefit not heavy."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
